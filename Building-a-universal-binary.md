@@ -4,7 +4,7 @@ This functionality is provided so it can be used in other native applications or
 
 __Important! before building, make sure you bump the version in package.json if required since it will compile down with the binary and the --version flag on the binary uses this file to return version output.__
 
-```console
+```shell
 # Verify that your version is correct first
 $ grep "version" package.json
 > "version": "3.1.0",
