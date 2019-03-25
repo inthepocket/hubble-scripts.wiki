@@ -7,6 +7,7 @@ __Using hubble-scripts with Sketch__
 - [Adding hubble-scripts in your project](https://github.com/inthepocket/hubble-scripts/wiki/Integrating-in-your-project)
 - [Formatting your Sketch document to use with Hubble](https://github.com/inthepocket/hubble-sketch-plugin/wiki/Artboard-formatting)
 - [Uploading output to cloud](https://github.com/inthepocket/hubble-scripts/wiki/Uploading-output-to-cloud)
+- [hubble-cli options](https://github.com/inthepocket/hubble-scripts/wiki/Hubble-cli-options)
 - [Troubleshooting](https://github.com/inthepocket/hubble-scripts/wiki/Troubleshooting)
 
 ---
